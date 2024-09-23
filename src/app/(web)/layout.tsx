@@ -18,6 +18,13 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: 'Hotel Management System',
   description: 'Discover the best hotel rooms',
+  icons:{
+    icon:[
+      {
+        url:"/images/favicon-logo.png"
+      }
+    ]
+  }
 };
 
 export default function RootLayout({
